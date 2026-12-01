@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Café Atlas | مقهى أطلس</title>
+<style>html{scroll-behavior:smooth}body{margin:0}.cx{--cream:#f6ead8;--bg:#fbf4ea;--ink:#2a1a10;--dark:#22130b;--acc:#b5532a;--gold:#e0a85c;--card:#fff9f0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic",sans-serif;color:var(--ink);background:var(--bg);overflow-x:hidden;line-height:1.6;position:relative}
+.cx *{box-sizing:border-box}
+.cx a{color:inherit;text-decoration:none}
+.cx .fr{display:none}.cx.lang-fr .fr{display:inline}.cx.lang-fr .ar{display:none}
+.cx h1,.cx h2,.cx h3{font-family:Georgia,"Noto Naskh Arabic",serif;margin:0;line-height:1.2}
+.cx-nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;justify-content:space-between;padding:12px 18px;background:#fbf4eacc;backdrop-filter:blur(10px);border-bottom:1px solid #2a1a1015}
+.cx-logo{display:flex;gap:8px;align-items:center;color:var(--acc);font-family:Georgia,serif;font-size:19px}
+.cx-links{display:none;gap:22px}
+.cx-links a{position:relative;padding:4px 0}.cx-links a:after{content:"";position:absolute;inset-inline:0;bottom:0;height:2px;background:var(--acc);transform:scaleX(0);transition:.3s;transform-origin:center}.cx-links a:hover:after{transform:scaleX(1)}
+.cx-lang{border:1.5px solid var(--acc);color:var(--acc);background:none;border-radius:99px;padding:6px 16px;font:600 14px inherit;font-family:inherit;cursor:pointer;min-height:40px;transition:.25s}.cx-lang:hover{background:var(--acc);color:#fff}
+.cx-hero{position:relative;min-height:700px;padding:56px 22px 64px;background:radial-gradient(120% 80% at 80% 0,#f3d9b1 0,#fbf4ea 60%);overflow:hidden;display:grid;gap:10px;align-content:start}
+.cx-bg-blob{position:absolute;border-radius:50%;filter:blur(50px);opacity:.5;animation:cxblob 12s ease-in-out infinite alternate}
+.b1{width:260px;height:260px;background:#e8a96a;top:-60px;inset-inline-start:-60px}.b2{width:220px;height:220px;background:#b5532a55;bottom:40px;inset-inline-end:-50px;animation-delay:-5s}
+@keyframes cxblob{to{transform:translate(30px,40px) scale(1.2)}}
+.cx-bean{position:absolute;left:var(--x);top:var(--y);width:22px;height:32px;background:#5a2e16;border-radius:50%;transform:rotate(var(--r));animation:cxfloat var(--d) ease-in-out infinite alternate;opacity:.8;box-shadow:inset -3px 0 #3b1c0b}
+.cx-bean:after{content:"";position:absolute;left:48%;top:4px;bottom:4px;width:2px;background:#d9a46c88;border-radius:2px;transform:skewX(-12deg)}
+@keyframes cxfloat{to{transform:translateY(-26px) rotate(calc(var(--r) + 40deg))}}
+.cx-hero-in{position:relative;z-index:2;max-width:560px}
+.cx-kicker{color:var(--acc);font-weight:700;letter-spacing:.04em;font-size:14px;margin:0 0 14px;animation:cxup .8s both}
+.cx-title{font-size:clamp(34px,9vw,64px);animation:cxup .8s .12s both}.cx-title em{font-style:normal;color:var(--acc);background:linear-gradient(transparent 62%,#e0a85c66 62%)}
+.cx-sub{font-size:17px;max-width:460px;margin:16px 0 24px;opacity:.85;animation:cxup .8s .25s both}
+.cx-cta{display:flex;flex-wrap:wrap;gap:12px;animation:cxup .8s .38s both}
+@keyframes cxup{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.cx-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:99px;background:var(--acc);color:#fff!important;font-weight:700;box-shadow:0 10px 24px #b5532a44;transition:.25s;position:relative;overflow:hidden}
+.cx-btn:hover{transform:translateY(-3px);box-shadow:0 16px 30px #b5532a55}.cx-btn.ghost{background:none;color:var(--acc)!important;border:2px solid var(--acc);box-shadow:none}.cx-btn.ghost:hover{background:var(--acc);color:#fff!important}
+.cx-cup{position:relative;z-index:1;width:100%;animation:cxup 1s .5s both}
+@keyframes cxbob{to{transform:translateY(-12px) rotate(-2deg)}}
+.cx-steam{fill:none;stroke:#8c5a3a;stroke-width:6;stroke-linecap:round;opacity:0;stroke-dasharray:80;stroke-dashoffset:80}.s2{animation-delay:.5s!important}.s3{animation-delay:1s!important}.cx-cupbtn.steam .cx-steam{animation:cxsteam 2.8s ease-in-out infinite}
+@keyframes cxsteam{0%{stroke-dashoffset:80;opacity:0;transform:translateY(10px)}30%{opacity:.7}100%{stroke-dashoffset:-40;opacity:0;transform:translateY(-16px)}}
+.cx-scroll{position:absolute;bottom:14px;left:50%;width:22px;height:36px;border:2px solid #2a1a1055;border-radius:14px}.cx-scroll:after{content:"";position:absolute;left:50%;top:6px;width:4px;height:8px;margin-left:-2px;background:var(--acc);border-radius:3px;animation:cxdot 1.6s infinite}
+@keyframes cxdot{to{transform:translateY(14px);opacity:0}}
+.cx-marquee{background:var(--acc);color:#fff;overflow:hidden;padding:14px 0;direction:ltr}
+.cx-track{display:flex;gap:22px;align-items:center;width:max-content;animation:cxmq 26s linear infinite;font:700 22px Georgia,serif;text-transform:uppercase;letter-spacing:.08em}
+.cx-track i{width:10px;height:10px;background:var(--gold);transform:rotate(45deg)}
+@keyframes cxmq{to{transform:translateX(-50%)}}
+.cx-sec{padding:64px 22px}.cx-sec h2{font-size:clamp(28px,6vw,44px);margin-bottom:18px}
+.cx-sec.dark{background:var(--dark);color:#f6e8d4}
+.cx-split{display:grid;gap:34px;max-width:1000px;margin:0 auto;align-items:center}
+.cx-split p{font-size:18px;max-width:480px}
+.cx-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+.cx-stats div{background:var(--card);border-radius:20px;padding:20px 6px;box-shadow:0 8px 24px #2a1a1012}
+.cx-stats b{display:block;font:700 clamp(26px,7vw,40px) Georgia,serif;color:var(--acc)}.cx-stats small{font-size:13px;opacity:.75}
+.cx-tabs{display:flex;gap:8px;margin:0 auto 26px;max-width:1000px;overflow-x:auto}
+.cx-tabs button{flex:0 0 auto;min-height:44px;padding:0 22px;border-radius:99px;border:1.5px solid #e0a85c88;background:none;color:#f6e8d4;font:600 15px inherit;font-family:inherit;cursor:pointer;transition:.25s}
+.cx-tabs button.on{background:var(--gold);color:#2a1a10;border-color:var(--gold)}
+.cx-cards{display:grid;gap:14px;max-width:1000px;margin:0 auto;grid-template-columns:1fr}
+.cx-cards[hidden]{display:none}
+.cx-card{position:relative;background:#2f1c10;border:1px solid #e0a85c33;border-radius:22px;padding:20px;display:grid;grid-template-columns:56px 1fr auto;gap:2px 16px;align-items:center;color:var(--gold);transition:.3s;animation:cxpop .5s both}
+.cx-card:nth-child(2){animation-delay:.08s}.cx-card:nth-child(3){animation-delay:.16s}.cx-card:nth-child(4){animation-delay:.24s}
+@keyframes cxpop{from{opacity:0;transform:translateY(20px) scale(.96)}to{opacity:1;transform:none}}
+.cx-card:hover{transform:translateY(-6px);background:#3a2314;box-shadow:0 18px 34px #0006}
+.cx-card svg{grid-row:span 2;width:52px;height:52px;transition:.4s}.cx-card:hover svg{transform:rotate(-10deg) scale(1.15)}
+.cx-card h3{color:#fbeedb;font-size:19px}.cx-card p{margin:0;color:#d9c2a3;font-size:14px}.cx-card b{grid-row:span 2;font:700 24px Georgia,serif}.cx-card b small{font-size:12px;opacity:.7}
+.cx-info{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:14px}.cx-info li{display:grid;gap:2px;padding-bottom:12px;border-bottom:1px solid #2a1a1018}.cx-info b{color:var(--acc);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.cx-map{border-radius:22px;overflow:hidden;box-shadow:0 14px 34px #2a1a101f}
+.cx-pin{animation:cxpin 1.8s ease-in-out infinite alternate}@keyframes cxpin{to{transform:translateY(-10px)}}
+.cx-pulse{transform-origin:150px 126px;animation:cxpulse 1.8s ease-out infinite}@keyframes cxpulse{from{transform:scale(.4);opacity:1}to{transform:scale(2.6);opacity:0}}
+.cx-foot{padding:26px 22px;text-align:center;font-size:13px;background:#efe1cd;opacity:.9}.cx-foot p{margin:0}
+.cx-reveal{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}.cx-reveal.in{opacity:1;transform:none}
+.cx.nojs .cx-reveal{opacity:1;transform:none}
+@media(min-width:760px){.cx-links{display:flex}.cx-hero{grid-template-columns:1.1fr .9fr;align-items:center;padding:90px 56px;min-height:720px}.cx-cup{margin:0}.cx-split{grid-template-columns:1fr 1fr}.cx-cards{grid-template-columns:repeat(2,1fr)}.cx-sec{padding:96px 56px}.cx-nav{padding:14px 56px}}
+@media(prefers-reduced-motion:reduce){.cx *{animation:none!important;transition:none!important}.cx-reveal{opacity:1;transform:none}.cx-steam{opacity:.5}}
+
+.cx-links button{background:none;border:0;font:600 16px inherit;font-family:inherit;color:var(--ink);cursor:pointer;position:relative;padding:6px 4px;transition:.25s}
+.cx-links button:after{content:"";position:absolute;inset-inline:0;bottom:0;height:2px;background:var(--acc);transform:scaleX(0);transition:.3s}.cx-links button:hover:after{transform:scaleX(1)}
+.cx-btn{border:0;font:700 16px inherit;font-family:inherit;cursor:pointer}
+.cx-btn.ghost{background:none}
+.cx-smoke{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.cx-hero .cx-hero-in,.cx-hero .cx-cupbtn{z-index:2}
+.cx-cupbtn{position:relative;display:block;width:min(300px,76%);margin:10px auto 0;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .15s}
+.cx-cupbtn:active{transform:scale(.96)}
+.cx-hint{display:block;text-align:center;margin-top:6px;font-weight:700;font-size:14px;color:var(--acc);animation:cxhint 1.8s ease-in-out infinite;color:#8a4a2a}
+.cx-cupbtn.steam .cx-hint{opacity:0;animation:none}
+@keyframes cxhint{50%{transform:translateY(-4px);opacity:.6}}
+.cx-view[hidden]{display:none}
+.cx-view.on{animation:cxview .6s both}@keyframes cxview{from{opacity:0}to{opacity:1}}
+.cx-links button.cur:after{transform:scaleX(1)}
+.cx-menupage{position:relative;min-height:900px;background:linear-gradient(#1a0e08,#2a160c);color:var(--cream);padding:34px 20px 70px;overflow:hidden;animation:cxview .6s both}
+.cx-pagein{position:relative;z-index:2;max-width:1040px;margin:0 auto}
+.cx-menupage h2{font-size:clamp(32px,7vw,54px);margin-bottom:18px}
+.cx-menupage .cx-eyebrow{color:var(--gold)}
+.cx-back{background:#f6ead71a;border:1px solid #f6ead733;color:inherit;font:600 14px inherit;font-family:inherit;border-radius:99px;padding:8px 18px;cursor:pointer;margin-bottom:24px;transition:.25s}.cx-back:hover{background:#f6ead733;transform:translateX(-3px)}
+.cx-pills{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 14px;margin-bottom:10px}
+.cx-pills button{--pc:#e3a857;position:relative;overflow:hidden;flex:0 0 auto;min-height:46px;padding:0 24px;border-radius:99px;border:1.5px solid var(--pc);background:transparent;color:var(--cream);font:700 15px inherit;font-family:inherit;cursor:pointer;transition:transform .2s,box-shadow .3s,background .3s,color .3s}
+.cx-pills button:before{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,#ffffff55,transparent);transform:skewX(-20deg)}
+.cx-pills button:hover{box-shadow:0 0 22px var(--pc);transform:translateY(-3px)}.cx-pills button:hover:before{animation:cxshine .8s}
+@keyframes cxshine{to{left:130%}}
+.cx-pills button.on{background:var(--pc);color:#1a0e08;box-shadow:0 8px 22px color-mix(in srgb,var(--pc) 50%,transparent)}
+.cx-pills button:active{transform:scale(.94)}
+.cx-rip{position:absolute;border-radius:50%;background:#fff;opacity:.5;transform:scale(0);animation:cxrip .6s ease-out forwards;pointer-events:none}
+@keyframes cxrip{to{transform:scale(4);opacity:0}}
+.cx-menu{display:grid;gap:18px}
+.cx-cat{border-radius:26px;padding:24px 20px;background:#f6ead70d;border:1px solid #f6ead71f;position:relative;overflow:hidden}
+.cx-cat[hidden]{display:none}
+.cx-cat:before{content:"";position:absolute;top:0;inset-inline:0;height:5px;background:var(--cc)}
+.cx-cat.c1{--cc:#c8552b}.c2{--cc:#8fae7e}.c3{--cc:#5fb3b3}.c4{--cc:#e3a857}
+.cx-cat h3{font-size:22px;color:var(--cc);margin-bottom:10px}
+.cx-cat ul{list-style:none;margin:0;padding:0}
+.cx-cat li{display:flex;align-items:flex-end;gap:8px;padding:11px 0;transition:transform .25s}.cx-cat li:hover{transform:translateX(8px)}
+.cx-cat li div{display:grid}.cx-cat li b{font-size:17px}.cx-cat li small{font-size:13px;opacity:.65}
+.cx-cat li i{flex:1;border-bottom:2px dotted #f6ead744;margin-bottom:7px;min-width:16px}
+.cx-cat li em{font:700 20px Georgia,serif;font-style:normal;color:var(--gold)}
+.cx-cat.pop{animation:cxpop .55s both}@keyframes cxpop{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:none}}
+.cx-cur{text-align:center;opacity:.6;font-size:13px;margin-top:22px}
+.cx-menupage .cx-reveal{opacity:1;transform:none}
+.cx-aboutpage{position:relative;min-height:800px;background:#f6ead8;color:var(--ink);overflow:hidden;animation:cxview .3s both}
+.cx-milk{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.cx-aboutin{position:relative;z-index:2;max-width:760px;margin:0 auto;padding:34px 22px 70px;opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}
+.cx-aboutpage.done .cx-aboutin{opacity:1;transform:none}
+.cx-aboutpage .cx-back{background:#2a1a1012;border-color:#2a1a1022}
+.cx-aboutpage h2{font-size:clamp(32px,7vw,54px);margin-bottom:16px}
+.cx-lead{font-size:19px;max-width:520px;margin:0 0 28px}
+.cx-aboutin .cx-stats{margin-bottom:30px}
+@media(min-width:760px){.cx-menu{grid-template-columns:1fr 1fr}.cx-menupage{padding:50px 56px 90px}.cx-aboutin{padding-top:60px}}
+@media(prefers-reduced-motion:reduce){.cx-steam{animation:none}}
+</style></head>
+<body><div class="cx" dir="rtl" lang="ar" id="cxroot">
+<header class="cx-nav">
+  <a class="cx-logo" href="#" data-go="home"><svg viewBox="0 0 40 40" width="30" height="30"><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 24c0-6 4-10 9-10s9 4 9 10z" fill="currentColor"/></svg><b>Café Atlas</b></a>
+  <nav class="cx-links"><button type="button" data-go="home"><span class="ar">الرئيسية</span><span class="fr">Accueil</span></button><button type="button" data-go="menu"><span class="ar">القائمة</span><span class="fr">Menu</span></button><button type="button" data-go="about"><span class="ar">معلومات عنا</span><span class="fr">À propos</span></button></nav>
+  <button class="cx-lang" type="button" data-lang-toggle><span class="ar">FR</span><span class="fr">عربي</span></button>
+</header>
+
+<main class="cx-view on" data-view="home">
+<section class="cx-hero" id="top">
+  <canvas class="cx-smoke" data-smoke="light"></canvas>
+  <div class="cx-bg-blob b1"></div><div class="cx-bg-blob b2"></div>
+  <span class="cx-bean" style="--x:8%;--y:14%;--d:7s;--r:20deg"></span>
+  <span class="cx-bean" style="--x:90%;--y:3%;--d:9s;--r:-30deg"></span>
+  <span class="cx-bean" style="--x:14%;--y:70%;--d:8s;--r:60deg"></span>
+  <span class="cx-bean" style="--x:78%;--y:74%;--d:6s;--r:110deg"></span>
+  <span class="cx-bean" style="--x:50%;--y:6%;--d:10s;--r:-70deg"></span>
+  <div class="cx-hero-in">
+    <p class="cx-kicker"><span class="ar">أكادير · قهوة مختصة · منذ 2019</span><span class="fr">Agadir · Café de spécialité · depuis 2019</span></p>
+    <h1 class="cx-title"><span class="ar">قهوة تبدأ <em>يومك</em> بحكاية</span><span class="fr">Un café qui <em>raconte</em> votre journée</span></h1>
+    <p class="cx-sub"><span class="ar">حمص طازج كل صباح، حلويات من الفرن، وجلسة هادئة تحت الشمس.</span><span class="fr">Torréfaction fraîche chaque matin, pâtisseries du four et une terrasse au soleil.</span></p>
+    <div class="cx-cta"><button class="cx-btn" type="button" data-go="menu"><span class="ar">شوف القائمة</span><span class="fr">Voir le menu</span></button><button class="cx-btn ghost" type="button" data-go="about"><span class="ar">معلومات عنا</span><span class="fr">À propos</span></button></div>
+  </div>
+  <button class="cx-cupbtn" type="button" data-cup aria-label="Cup">
+<div class="cx-cup">
+    <svg viewBox="0 0 320 300" width="100%">
+      <defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5e6d3"/><stop offset="1" stop-color="#d9b48a"/></linearGradient>
+      <linearGradient id="co" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b3a1f"/><stop offset="1" stop-color="#2e170a"/></linearGradient></defs>
+      <ellipse cx="160" cy="272" rx="130" ry="18" fill="#00000030"/>
+      <ellipse cx="160" cy="250" rx="125" ry="22" fill="#e8d3b8"/>
+      <path d="M232 130c46-6 52 52 4 66" fill="none" stroke="#e8c9a0" stroke-width="14" stroke-linecap="round"/>
+      <path d="M60 120h200c0 80-30 130-100 130S60 200 60 120z" fill="url(#cg)"/>
+      <ellipse cx="160" cy="120" rx="100" ry="20" fill="url(#co)"/>
+      <path class="cx-art-fixed" d="M130 120c10-8 20 8 30 0s20 8 30 0" fill="none" stroke="#f1d2a8" stroke-width="5" stroke-linecap="round"/>
+      <path class="cx-steam s1" d="M120 90c-14-20 14-30 0-52" />
+      <path class="cx-steam s2" d="M160 86c-14-22 14-34 0-60" />
+      <path class="cx-steam s3" d="M200 90c-14-20 14-30 0-52" />
+    </svg>
+  </div>
+
+    <small class="cx-hint"><span class="ar">☕ اضغط على الفنجان</span><span class="fr">☕ Touchez la tasse</span></small>
+  </button>
+</section>
+<div class="cx-marquee" aria-hidden="true"><div class="cx-track"><span>espresso</span><i></i><span>قهوة</span><i></i><span>cappuccino</span><i></i><span>نص نص</span><i></i><span>croissant</span><i></i><span>أتاي</span><i></i><span>cold brew</span><i></i><span>espresso</span><i></i><span>قهوة</span><i></i><span>cappuccino</span><i></i><span>نص نص</span><i></i><span>croissant</span><i></i><span>أتاي</span><i></i><span>cold brew</span><i></i></div></div>
+
+<section class="cx-sec cx-visit" id="visit">
+  <div class="cx-split">
+    <div class="cx-reveal">
+      <h2><span class="ar">زورونا</span><span class="fr">Passez nous voir</span></h2>
+      <ul class="cx-info">
+        <li><b><span class="ar">العنوان</span><span class="fr">Adresse</span></b><span class="ar">شارع الحسن الثاني، أكادير (مثال)</span><span class="fr">Bd Hassan II, Agadir (exemple)</span></li>
+        <li><b><span class="ar">الأوقات</span><span class="fr">Horaires</span></b><span class="ar">كل يوم 7:00 – 23:00</span><span class="fr">Tous les jours 7h00 – 23h00</span></li>
+        <li><b><span class="ar">الهاتف</span><span class="fr">Téléphone</span></b><bdi dir="ltr">+212 6 00 00 00 00</bdi></li>
+      </ul>
+      <button class="cx-btn" type="button" data-go="menu"><span class="ar">اكتشف القائمة</span><span class="fr">Découvrir le menu</span></button>
+    </div>
+    <div class="cx-map cx-reveal" aria-hidden="true"><svg viewBox="0 0 300 220" width="100%"><rect width="300" height="220" rx="22" fill="#efe1cd"/><path d="M0 150C60 120 90 170 150 140S250 100 300 120M40 0c20 60 0 100 40 150s0 70 20 70M200 0c-10 50 30 70 10 120" stroke="#d7c1a0" stroke-width="10" fill="none"/><g class="cx-pin"><path d="M150 40c-20 0-32 14-32 30 0 22 32 52 32 52s32-30 32-52c0-16-12-30-32-30z" fill="#b5532a"/><circle cx="150" cy="70" r="11" fill="#fff"/></g><ellipse class="cx-pulse" cx="150" cy="126" rx="14" ry="5" fill="none" stroke="#b5532a" stroke-width="2"/></svg></div>
+  </div>
+</section>
+</main>
+
+<main class="cx-view cx-menupage" data-view="menu" hidden>
+  <canvas class="cx-smoke" data-smoke="dark"></canvas>
+  <div class="cx-pagein">
+    <button class="cx-back" type="button" data-go="home"><span class="ar">→ رجوع</span><span class="fr">← Retour</span></button>
+    <p class="cx-eyebrow"><span class="ar">اختار مزاجك</span><span class="fr">Choisissez votre humeur</span></p>
+    <h2><span class="ar">القائمة</span><span class="fr">Le menu</span></h2>
+    <div class="cx-pills" role="tablist">
+      <button type="button" class="on" data-filter="all"><span class="ar">الكل</span><span class="fr">Tout</span></button>
+      <button type="button" data-filter="coffee" style="--pc:#c8552b"><span class="ar">قهوة</span><span class="fr">Café</span></button>
+      <button type="button" data-filter="tea" style="--pc:#8fae7e"><span class="ar">أتاي</span><span class="fr">Thé</span></button>
+      <button type="button" data-filter="cold" style="--pc:#5fb3b3"><span class="ar">بارد</span><span class="fr">Froid</span></button>
+      <button type="button" data-filter="bake" style="--pc:#e3a857"><span class="ar">حلويات</span><span class="fr">Douceurs</span></button>
+    </div>
+    <div class="cx-menu"><div class="cx-cat c1 cx-reveal" data-cat="coffee"><h3><span class="ar">البار ديال القهوة</span><span class="fr">Bar à café</span></h3><ul><li><div><b><span class="ar">إسبريسو</span><span class="fr">Espresso</span></b><small><span class="ar">مركز وغني بالكريما</span><span class="fr">Intense, crème épaisse</span></small></div><i></i><em>14</em></li><li><div><b><span class="ar">كابتشينو</span><span class="fr">Cappuccino</span></b><small><span class="ar">حليب مخفوق وفن اللاتي</span><span class="fr">Mousse de lait, latte art</span></small></div><i></i><em>22</em></li><li><div><b><span class="ar">نص نص</span><span class="fr">Noss noss</span></b><small><span class="ar">نص قهوة ونص حليب</span><span class="fr">Moitié café, moitié lait</span></small></div><i></i><em>16</em></li><li><div><b><span class="ar">فلات وايت</span><span class="fr">Flat white</span></b><small><span class="ar">إسبريسو مزدوج وحليب حريري</span><span class="fr">Double espresso, lait soyeux</span></small></div><i></i><em>24</em></li></ul></div><div class="cx-cat c2 cx-reveal" data-cat="tea"><h3><span class="ar">أتاي وأعشاب</span><span class="fr">Thé & infusions</span></h3><ul><li><div><b><span class="ar">أتاي بالنعناع</span><span class="fr">Thé à la menthe</span></b><small><span class="ar">فالبراد التقليدي</span><span class="fr">Servi dans la théière</span></small></div><i></i><em>12</em></li><li><div><b><span class="ar">شيبة وزعتر</span><span class="fr">Absinthe & thym</span></b><small><span class="ar">أعشاب جبلية طرية</span><span class="fr">Herbes fraîches des montagnes</span></small></div><i></i><em>14</em></li><li><div><b><span class="ar">زنجبيل وعسل</span><span class="fr">Gingembre & miel</span></b><small><span class="ar">دافي ومنعش</span><span class="fr">Chaud et réconfortant</span></small></div><i></i><em>15</em></li></ul></div><div class="cx-cat c3 cx-reveal" data-cat="cold"><h3><span class="ar">بارد</span><span class="fr">Froid</span></h3><ul><li><div><b><span class="ar">كولد برو</span><span class="fr">Cold brew</span></b><small><span class="ar">منقوع 18 ساعة</span><span class="fr">Infusé 18 heures</span></small></div><i></i><em>26</em></li><li><div><b><span class="ar">آيس لاتي</span><span class="fr">Latte glacé</span></b><small><span class="ar">حليب بارد وإسبريسو</span><span class="fr">Lait froid et espresso</span></small></div><i></i><em>28</em></li><li><div><b><span class="ar">عصير برتقال</span><span class="fr">Jus d'orange</span></b><small><span class="ar">معصور فالحين</span><span class="fr">Pressé minute</span></small></div><i></i><em>18</em></li></ul></div><div class="cx-cat c4 cx-reveal" data-cat="bake"><h3><span class="ar">من الفرن</span><span class="fr">Du four</span></h3><ul><li><div><b><span class="ar">كرواسون</span><span class="fr">Croissant</span></b><small><span class="ar">زبدة وطراوة</span><span class="fr">Pur beurre, feuilleté</span></small></div><i></i><em>9</em></li><li><div><b><span class="ar">براونيز</span><span class="fr">Brownie</span></b><small><span class="ar">شوكولا داكنة وجوز</span><span class="fr">Chocolat noir et noix</span></small></div><i></i><em>15</em></li><li><div><b><span class="ar">شباكية</span><span class="fr">Chebakia</span></b><small><span class="ar">بالعسل والسمسم</span><span class="fr">Miel et sésame</span></small></div><i></i><em>10</em></li></ul></div></div>
+    <p class="cx-cur"><span class="ar">الأثمنة بالدرهم (MAD)</span><span class="fr">Prix en dirhams (MAD)</span></p>
+  </div>
+</main>
+
+<main class="cx-view cx-aboutpage" data-view="about" hidden>
+  <canvas class="cx-milk"></canvas>
+  <div class="cx-aboutin">
+    <button class="cx-back" type="button" data-go="home"><span class="ar">→ رجوع</span><span class="fr">← Retour</span></button>
+    <p class="cx-eyebrow"><span class="ar">قصتنا</span><span class="fr">Notre histoire</span></p>
+    <h2><span class="ar">من الحبة للكاس</span><span class="fr">De la graine à la tasse</span></h2>
+    <p class="cx-lead"><span class="ar">كنختارو الحبوب من مزارع صغيرة، وكنحمصوها نحن فالمحل. كل كاس كيتحضر على الطلب، بلا استعجال وبلا اختصار.</span><span class="fr">Nous choisissons des grains de petites fermes et nous les torréfions sur place. Chaque tasse est préparée à la commande, sans raccourci.</span></p>
+    <div class="cx-stats">
+      <div class="st1"><b data-count="12">0</b><small><span class="ar">نوع قهوة</span><span class="fr">variétés</span></small></div>
+      <div class="st2"><b data-count="4800">0</b><small><span class="ar">كاس فالشهر</span><span class="fr">tasses / mois</span></small></div>
+      <div class="st3"><b data-count="5">0</b><small><span class="ar">سنوات</span><span class="fr">années</span></small></div>
+    </div>
+    <button class="cx-btn" type="button" data-go="menu"><span class="ar">شوف القائمة</span><span class="fr">Voir le menu</span></button>
+  </div>
+</main>
+<footer class="cx-foot"><p><span class="ar">نموذج تجريبي لموقع مقهى · الاسم والمعلومات للمثال فقط</span><span class="fr">Maquette de démonstration · nom et infos fictifs</span></p></footer>
+
+</div><script>function cxInit(root){
+  var views={};root.querySelectorAll('[data-view]').forEach(function(v){views[v.getAttribute('data-view')]=v});
+  var counted=false,cur='home';
+  function count(){root.querySelectorAll('[data-count]').forEach(function(el){var to=+el.dataset.count,t0=performance.now();(function f(t){var p=Math.min(1,(t-t0)/1500);el.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString('en');if(p<1)requestAnimationFrame(f)})(t0)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12}):null;
+  root.querySelectorAll('.cx-reveal').forEach(function(el){if(io)io.observe(el);else el.classList.add('in')});
+  function go(name){
+    cur=name;
+    Object.keys(views).forEach(function(k){var v=views[k];if(k===name){v.hidden=false;v.classList.remove('on');void v.offsetWidth;v.classList.add('on')}else v.hidden=true});
+    root.querySelectorAll('.cx-links button').forEach(function(b){b.classList.toggle('cur',b.getAttribute('data-go')===name)});
+    root.scrollIntoView({block:'start'});window.scrollTo(0,0);
+    if(name==='menu')popMenu(root.querySelector('[data-filter].on'));
+    if(name==='about')milk();
+    resizeSmoke();
+  }
+  root.addEventListener('click',function(e){
+    var g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.getAttribute('data-go'));return}
+  });
+  root.querySelector('[data-lang-toggle]').addEventListener('click',function(){var fr=root.classList.toggle('lang-fr');root.setAttribute('dir',fr?'ltr':'rtl');root.setAttribute('lang',fr?'fr':'ar')});
+  // ripple on buttons
+  root.addEventListener('pointerdown',function(e){var b=e.target.closest('.cx-pills button,.cx-btn,.cx-lang,.cx-back');if(!b)return;var r=b.getBoundingClientRect(),s=Math.max(r.width,r.height),d=document.createElement('span');d.className='cx-rip';d.style.cssText='width:'+s+'px;height:'+s+'px;left:'+(e.clientX-r.left-s/2)+'px;top:'+(e.clientY-r.top-s/2)+'px';if(getComputedStyle(b).position==='static')b.style.position='relative';b.style.overflow='hidden';b.appendChild(d);setTimeout(function(){d.remove()},650)});
+  // menu filter
+  function popMenu(btn){var f=btn?btn.getAttribute('data-filter'):'all',n=0;root.querySelectorAll('.cx-cat').forEach(function(c){var show=f==='all'||c.getAttribute('data-cat')===f;c.hidden=!show;c.classList.remove('pop');if(show){void c.offsetWidth;c.style.animationDelay=(n++*0.09)+'s';c.classList.add('pop')}})}
+  root.querySelectorAll('[data-filter]').forEach(function(b){b.addEventListener('click',function(){root.querySelectorAll('[data-filter]').forEach(function(x){x.classList.toggle('on',x===b)});popMenu(b)})});
+  // cup steam on press only
+  var cup=root.querySelector('[data-cup]'),st;
+  cup.addEventListener('click',function(){cup.classList.add('steam');clearTimeout(st);st=setTimeout(function(){cup.classList.remove('steam')},5200)});
+  // smoke canvases
+  var smokes=[];
+  var sprite=document.createElement('canvas');sprite.width=sprite.height=128;(function(){var g=sprite.getContext('2d'),gr=g.createRadialGradient(64,64,0,64,64,64);gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(.5,'rgba(255,255,255,.45)');gr.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=gr;g.fillRect(0,0,128,128)})();
+  var tints={light:[[140,96,60],.11],dark:[[255,226,190],.09]};
+  root.querySelectorAll('canvas[data-smoke]').forEach(function(cv){
+    var t=tints[cv.getAttribute('data-smoke')],tc=document.createElement('canvas');tc.width=tc.height=128;var g=tc.getContext('2d');g.drawImage(sprite,0,0);g.globalCompositeOperation='source-in';g.fillStyle='rgb('+t[0].join(',')+')';g.fillRect(0,0,128,128);
+    var ps=[];for(var i=0;i<26;i++)ps.push(mk(true));
+    function mk(init){return{x:Math.random(),y:init?Math.random():1.15,r:90+Math.random()*130,v:.018+Math.random()*.03,d:(Math.random()-.5)*.02,a:0,life:Math.random(),ph:Math.random()*6}}
+    smokes.push({cv:cv,tc:tc,ps:ps,a:t[1],mk:mk})
+  });
+  function resizeSmoke(){smokes.forEach(function(s){var w=s.cv.clientWidth,h=s.cv.clientHeight;if(w&&h&&(s.cv.width!==w||s.cv.height!==h)){s.cv.width=w;s.cv.height=h}})}
+  var last=performance.now();
+  function smokeFrame(now){
+    var dt=Math.min(.05,(now-last)/1000);last=now;
+    smokes.forEach(function(s){var cv=s.cv;if(cv.offsetParent===null)return;var w=cv.width,h=cv.height;if(!w||!h)return;var g=cv.getContext('2d');g.clearRect(0,0,w,h);
+      s.ps.forEach(function(p,i){p.y-=p.v*dt*1.4;p.x+=Math.sin(now/3000+p.ph)*p.d*dt+p.d*dt*.5;p.r+=dt*8;
+        if(p.y<-.25){s.ps[i]=s.mk(false);p=s.ps[i]}
+        var fade=Math.min(1,(1.15-p.y)*3)*Math.min(1,(p.y+.25)*2.2);g.globalAlpha=Math.max(0,fade)*s.a*1.8;
+        var R=p.r*(w<500?.8:1);g.drawImage(s.tc,p.x*w-R,p.y*h-R,R*2,R*2)});
+      g.globalAlpha=1});
+    requestAnimationFrame(smokeFrame)}
+  resizeSmoke();window.addEventListener('resize',resizeSmoke);requestAnimationFrame(smokeFrame);
+  setTimeout(resizeSmoke,300);
+  // milk pour
+  var about=views.about,mc=about.querySelector('.cx-milk'),mraf=0;
+  function milk(){
+    cancelAnimationFrame(mraf);about.classList.remove('done');
+    var w=mc.width=about.clientWidth||390,h=mc.height=about.clientHeight||800,g=mc.getContext('2d'),t0=performance.now(),DUR=4800,fin=false;
+    function ease(x){return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2}
+    function f(now){
+      var t=now-t0,p=ease(Math.max(0,Math.min(1,(t-500)/(DUR-500)))),top=h-(h+30)*p;
+      g.clearRect(0,0,w,h);
+      var cx=w/2+Math.sin(t/420)*8,str=Math.max(0,Math.min(1,t/450))*(p>.96?Math.max(0,1-(p-.96)/.04):1),sw=34*str*(.85+.15*Math.sin(t/110));
+      var amp=11*(1-Math.pow(p,3));
+      var lg=g.createLinearGradient(0,top,0,h);lg.addColorStop(0,'#fffaf0');lg.addColorStop(1,'#f1e0c6');
+      g.fillStyle=lg;g.beginPath();g.moveTo(0,h);
+      for(var x=0;x<=w;x+=6){var d=Math.abs(x-cx),y=top+Math.sin(x/38+t/260)*amp+Math.sin(x/17-t/180)*amp*.4+Math.exp(-d*d/2400)*14*str*Math.sin(t/90);g.lineTo(x,y)}
+      g.lineTo(w,h);g.closePath();g.fill();
+      if(str>.02){var sy=Math.min(h,t*1.1);var bot=Math.min(sy,top+6);var sg=g.createLinearGradient(cx-sw,0,cx+sw,0);sg.addColorStop(0,'#efe0c8');sg.addColorStop(.35,'#fffdf7');sg.addColorStop(1,'#eadbc0');g.fillStyle=sg;g.beginPath();g.moveTo(cx-sw/2,-5);g.bezierCurveTo(cx-sw/2+Math.sin(t/200)*5,bot*.4,cx-sw*.4,bot*.7,cx-sw*.5,bot);g.lineTo(cx+sw*.5,bot);g.bezierCurveTo(cx+sw*.4,bot*.7,cx+sw/2+Math.sin(t/230)*5,bot*.4,cx+sw/2,-5);g.closePath();g.fill();
+        if(bot>=top){g.fillStyle='rgba(255,250,240,.9)';for(var i=0;i<7;i++){var a=t/140+i*1.3,rr=10+Math.abs(Math.sin(a))*26*str;g.beginPath();g.arc(cx+Math.cos(a*1.7)*rr*1.4,top-Math.abs(Math.sin(a*1.3))*22*str,3+2*Math.sin(a)*Math.sin(a),0,6.3);g.fill()}}}
+      if(p>=1&&!fin){fin=true;about.classList.add('done');if(!counted||true){count()}}
+      if(!fin||t<DUR+300)mraf=requestAnimationFrame(f);else{g.clearRect(0,0,w,h);g.fillStyle='#f6ead8';g.fillRect(0,0,w,h);var lg2=g.createLinearGradient(0,0,0,h);lg2.addColorStop(0,'#fffaf0');lg2.addColorStop(1,'#f1e0c6');g.fillStyle=lg2;g.fillRect(0,0,w,h)}
+    }
+    mraf=requestAnimationFrame(f);
+  }
+  window.addEventListener('resize',function(){if(cur==='about'&&about.classList.contains('done')){var w=mc.width=about.clientWidth,h=mc.height=about.clientHeight,g=mc.getContext('2d');var lg=g.createLinearGradient(0,0,0,h);lg.addColorStop(0,'#fffaf0');lg.addColorStop(1,'#f1e0c6');g.fillStyle=lg;g.fillRect(0,0,w,h)}});
+  root.querySelector('.cx-links button[data-go="home"]').classList.add('cur');
+}
+
+cxInit(document.getElementById('cxroot'));</script></body></html>
